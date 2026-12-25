@@ -17,7 +17,7 @@ export function HomePage() {
         <div className="mx-auto max-w-6xl px-3 pb-6 pt-4 sm:px-6 sm:pb-8 sm:pt-8">
           <img
             src={heroImage}
-            alt="Wave Services GmbH — Zuverlässig, pünktlich, professionell"
+            alt="Wave Services — Diskret, komfortabel, verlässlich"
             className="h-auto w-full rounded-2xl object-contain"
           />
           <p className="mx-auto mt-6 max-w-3xl text-center font-display text-xl font-semibold leading-snug tracking-tight text-ink sm:mt-8 sm:text-2xl lg:text-3xl">
