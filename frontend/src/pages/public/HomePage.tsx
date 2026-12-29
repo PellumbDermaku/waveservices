@@ -21,7 +21,7 @@ export function HomePage() {
             className="h-auto w-full rounded-2xl object-contain"
           />
           <p className="mx-auto mt-6 max-w-3xl text-center font-display text-xl font-semibold leading-snug tracking-tight text-ink sm:mt-8 sm:text-2xl lg:text-3xl">
-            „Sie kommen als Kunde und gehen als Freund.“
+            Einsteigen, ankommen, sich zu Hause fühlen.
           </p>
           <div className="mt-6 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <NavLink
