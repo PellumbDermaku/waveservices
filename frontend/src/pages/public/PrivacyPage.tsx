@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { company, companyAddress } from '@/lib/company'
+import { company } from '@/lib/company'
 
 export function PrivacyPage() {
   return (
@@ -19,7 +19,7 @@ export function PrivacyPage() {
         <section className="mt-8 space-y-2 text-ink-muted">
           <h2 className="font-display text-xl font-semibold text-ink">1. Verantwortliche Stelle</h2>
           <p>{company.name}</p>
-          <p>{companyAddress}</p>
+          <p>{company.city}, {company.country}</p>
           <p>
             E-Mail:{' '}
             <a className="break-all text-ink underline-offset-2 hover:underline" href={`mailto:${company.email}`}>

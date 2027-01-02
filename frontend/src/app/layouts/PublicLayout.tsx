@@ -2,7 +2,6 @@ import { NavLink, Outlet } from 'react-router-dom'
 import { ConsentBanner } from '@/components/ConsentBanner'
 import { ThemeToggle } from '@/components/ui/ThemeToggle'
 import { cn } from '@/lib/cn'
-import { company } from '@/lib/company'
 import { clearConsent } from '@/lib/consent'
 
 const links = [
@@ -64,9 +63,6 @@ export function PublicLayout() {
             <p className="font-display text-lg font-bold">Wave Services GmbH</p>
             <p className="mt-1 max-w-sm text-sm text-ink-muted">
               Transport, Logistik und professionelle Dienstleistungen in Zürich.
-            </p>
-            <p className="mt-2 text-sm text-ink-muted">
-              {company.street}, {company.zipCity}
             </p>
             <p className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
               <NavLink to="/impressum" className="text-ink underline-offset-2 hover:underline">

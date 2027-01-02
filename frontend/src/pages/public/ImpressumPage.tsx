@@ -1,4 +1,4 @@
-import { company, companyAddress } from '@/lib/company'
+import { company } from '@/lib/company'
 
 export function ImpressumPage() {
   return (
@@ -13,8 +13,7 @@ export function ImpressumPage() {
           <h2 className="font-display text-xl font-semibold text-ink">Angaben zum Unternehmen</h2>
           <p className="font-semibold text-ink">{company.name}</p>
           <p>{company.legalForm}</p>
-          <p>{company.street}</p>
-          <p>{company.zipCity}</p>
+          <p>{company.city}</p>
           <p>{company.country}</p>
         </section>
 
@@ -72,7 +71,7 @@ export function ImpressumPage() {
           </p>
         </section>
 
-        <p className="mt-8 text-sm text-ink-muted">Stand: Dezember 2026. Adresse gemäss Handelsregister: {companyAddress}.</p>
+        <p className="mt-8 text-sm text-ink-muted">Stand: Dezember 2026.</p>
       </div>
     </div>
   )

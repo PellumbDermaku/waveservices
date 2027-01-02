@@ -276,9 +276,7 @@ export function ContactPage() {
         </p>
         <div className="mt-8 space-y-3 text-sm text-ink-muted">
           <p>
-            {company.street}
-            <br />
-            {company.zipCity}
+            {company.city}
             <br />
             {company.country}
           </p>

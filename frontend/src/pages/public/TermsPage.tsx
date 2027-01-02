@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { company, companyAddress } from '@/lib/company'
+import { company } from '@/lib/company'
 
 export function TermsPage() {
   return (
@@ -12,7 +12,7 @@ export function TermsPage() {
           Nutzungsbedingungen
         </h1>
         <p className="mt-6 leading-relaxed text-ink-muted">
-          Diese Bedingungen gelten für die Nutzung der Website von {company.name}, {companyAddress}.
+          Diese Bedingungen gelten für die Nutzung der Website von {company.name}, {company.city}, {company.country}.
         </p>
 
         <section className="mt-8 space-y-3 leading-relaxed text-ink-muted">
