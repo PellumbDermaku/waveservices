@@ -30,7 +30,7 @@ export function ServicesPage() {
     <div className="mx-auto max-w-6xl px-3 py-12 sm:px-6 sm:py-16 lg:py-24">
       <h1 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Dienstleistungen</h1>
       <p className="mt-3 max-w-2xl text-ink-muted">
-        Transport, Logistik, Kundenservice und Eventorganisation — in Zürich, mit direkter Antwort.
+        Transport, Logistik, Kundenservice und Eventorganisation, mit direkter Antwort.
       </p>
       <div className="mt-10 grid gap-8 sm:mt-12 sm:grid-cols-2 sm:gap-10">
         {services.map((service) => (
