@@ -85,7 +85,7 @@ export function HomePage() {
               },
               {
                 title: 'Zuverlässig und pünktlich',
-                body: 'Private Fahrten mit dem Mercedes V-Class mit 7 Sitzen, in der Stadt, zum Hotel und zum Flughafen.',
+                body: 'Private Fahrten mit der Mercedes V-Klasse für bis zu 7 Personen, für Flughafentransfers, Teamausflüge, Schul- und Seniorenfahrten in Zürich und der ganzen Schweiz. Schreiben Sie uns einfach Ihren Abfahrtsort und das gewünschte Ziel.',
               },
             ].map((item) => (
               <div key={item.title}>

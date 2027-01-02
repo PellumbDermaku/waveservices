@@ -4,7 +4,7 @@ import { assetUrl } from '@/lib/assetUrl'
 const services = [
   {
     title: 'Transport',
-    body: 'Private Fahrten mit dem Mercedes V-Class mit 7 Sitzen, in der Stadt, zum Hotel und zum Flughafen. Schreiben Sie uns den Abfahrtsort und das Ziel.',
+    body: 'Private Fahrten mit der Mercedes V-Klasse für bis zu 7 Personen, für Flughafentransfers, Teamausflüge, Schul- und Seniorenfahrten in Zürich und der ganzen Schweiz. Schreiben Sie uns einfach Ihren Abfahrtsort und das gewünschte Ziel.',
   },
   {
     title: 'Logistik',
