@@ -47,7 +47,7 @@ export function ServicesPage() {
             key={photo.src}
             src={photo.src}
             alt={photo.alt}
-            className="h-48 w-full rounded-2xl object-cover sm:h-52 lg:h-56"
+            className="aspect-[3/4] w-full rounded-2xl object-cover"
           />
         ))}
       </div>

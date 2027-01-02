@@ -112,7 +112,7 @@ export function HomePage() {
                 src={photo.src}
                 alt={index < fleetPhotos.length ? photo.alt : ''}
                 aria-hidden={index >= fleetPhotos.length}
-                className="h-44 w-[78vw] max-w-80 shrink-0 rounded-2xl object-cover sm:h-64 sm:w-[28rem] sm:max-w-none lg:h-72"
+                className="aspect-[3/4] h-80 w-auto shrink-0 rounded-2xl object-cover sm:h-[26rem] lg:h-[30rem]"
               />
             ))}
           </div>
