@@ -4,10 +4,10 @@ import { assetUrl } from '@/lib/assetUrl'
 const heroImage = assetUrl('brand/wave-services-banner.jpg')
 
 const fleetPhotos = [
-  { src: assetUrl('fleet/van-qytet.png'), alt: 'Mercedes V-Class nachts in der Stadt' },
-  { src: assetUrl('fleet/van-hotel.png'), alt: 'Mercedes V-Class vor dem Hotel' },
-  { src: assetUrl('fleet/van-hotel-shi.png'), alt: 'Mercedes V-Class vor dem Hotel im Regen' },
-  { src: assetUrl('fleet/van-brenda.png'), alt: 'Innenraum des Mercedes V-Class mit 7 Sitzen' },
+  { src: assetUrl('fleet/van-qytet.jpg'), alt: 'Mercedes V-Class nachts in der Stadt' },
+  { src: assetUrl('fleet/van-terminal.jpg'), alt: 'Mercedes V-Class vor dem Terminal' },
+  { src: assetUrl('fleet/van-hotel-shi.jpg'), alt: 'Mercedes V-Class vor dem Hotel im Regen' },
+  { src: assetUrl('fleet/van-vorne.jpg'), alt: 'Mercedes V-Class von vorne' },
 ]
 
 export function HomePage() {

@@ -21,8 +21,8 @@ const services = [
 ]
 
 const fleet = [
-  { src: assetUrl('fleet/van-qytet.png'), alt: 'Mercedes V-Class nachts in der Stadt' },
-  { src: assetUrl('fleet/van-hotel.png'), alt: 'Mercedes V-Class vor dem Hotel' },
+  { src: assetUrl('fleet/van-qytet.jpg'), alt: 'Mercedes V-Class nachts in der Stadt' },
+  { src: assetUrl('fleet/van-hotel-shi.jpg'), alt: 'Mercedes V-Class vor dem Hotel im Regen' },
 ]
 
 export function ServicesPage() {
